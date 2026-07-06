@@ -1,0 +1,17 @@
+{
+  "name": "prime-factor-tool",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prime and factor CLI for small integers.",
+  "author": "Paige Ellis",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cli.ts",
+    "test": "node --experimental-strip-types --test tests/primes.test.ts",
+    "check": "node --experimental-strip-types --check src/primes.ts && node --experimental-strip-types --check src/cli.ts && node --experimental-strip-types --check tests/primes.test.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
